@@ -61,3 +61,7 @@ Repayment images are saved in `src/public/transactions` and served via `/transac
 
 ## Redis
 Used for dashboard summary cache and simple invalidation after loan/repayment creation.
+
+
+## Frontend integration
+See `FRONTEND_INTEGRATION.md` for endpoint-by-endpoint frontend usage documentation.
